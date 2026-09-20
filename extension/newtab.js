@@ -200,6 +200,7 @@ function buildECOption(apiData) {
     },
     tooltip: {
       confine: true, backgroundColor: '#1c2128', borderColor: '#30363d', padding: [10, 14],
+      appendValue: false, // ←新增这一行
       textStyle: { color: '#e6edf3', fontSize: 13, fontFamily: 'Microsoft YaHei, SimHei, sans-serif' },
       formatter: p => p.data?._hover || p.data?.name || '',
     },
